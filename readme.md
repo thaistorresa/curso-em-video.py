@@ -1,0 +1,1 @@
+Olá, esse projeto foi criado para eu aprender a usar Python
