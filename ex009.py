@@ -1,0 +1,4 @@
+# Faça um programa que leia um número inteiro qualquer e mostre na tela a sua tabuada.
+n = int(input('Escolha um número:'))
+print('O número escolhido foi {}, sendo assim sua tabuada é:' .format(n), '\n -------------------', '\n 0  x', n, '= {}' .format(n*0), '\n 1  x', n, '= {}' .format(n*1), '\n 2  x', n, '= {}' .format(n*2), '\n 3  x', n, '= {}' .format(n*3), '\n 4  x', n, '= {}' .format(n*4), '\n 5  x', n, '= {}' .format(n*5), '\n 6  x', n, '= {}' .format(n*6), '\n 7  x', n, '= {}' .format(n*7), '\n 8  x', n, '= {}' .format(n*8), '\n 9  x', n, '= {}' .format(n*9), '\n 10 x', n, '= {}' .format(n*10), '\n -------------------')
+# Podia ter feito varios prints('{} x {:2} = {}' .format(n, 1, n*1)) e os traços como print('-' * 12)
