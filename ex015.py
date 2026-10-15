@@ -1,6 +1,6 @@
-# Faça um programa que leia o comprimento do cateto oposto e do cateto adjacente de um triângulo retângulo, calcule e mostre o comprimento da hipotenusa
-import math
-co = int(input('Digite o tamanho do cateto oposto:'))
-ca = int(input('Digite o tamanho do cateto adjacente:'))
-h = math.sqrt((co**2) + (ca**2))
-print('O cateto oposto é igual a {}, o cateto adjacente é igual a {}, logo a hipotenusa é {:.0f}.' .format(co, ca, h))
+# Escreva um programa que pergunte a quantidade de Km percorridos por um carro alugado e a quantidade de dias pelos quais ele foi alugado.
+# Calcule o preço a pagar, sabendo que o carro custa R$60 por dia e R$0,15 por Km rodado.
+km = float(input('Quantos Km foram percorridos?'))
+d = int(input('Em quantos dias?'))
+p = (d * 60) + (km * 0.15)
+print('Sabendo que o carro percorreu {}km em {} dias, o valor a pagar é R${:.2f}.' .format(km, d, p))
