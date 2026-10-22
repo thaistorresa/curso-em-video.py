@@ -6,5 +6,4 @@ frase = input('Digite uma frase: ')
 n = frase.count('a')
 print('Nessa frase escolhida a letra "A" aparece {} vezes.' .format(frase.count('a')))
 print('Na primeira vez aparece no indice {}.' .format(frase.find('a')))
-print('E a última vez aparece em {};' .format(?))
-
+print('E a última vez aparece em {};' .format(n))

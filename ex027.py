@@ -4,6 +4,6 @@
 # último: Souza
 nome = input('Digite seu nome completo: ')
 quant = nome.split()
-q = len(quant)
+q = int(len(quant))
 print('Primeiro:', quant[0])
 print('Último:', quant[q])

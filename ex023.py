@@ -5,9 +5,12 @@
 # dezena: 3
 # centena: 8
 # milhar: 1
-numero = input('Digite um número: ')
-print('Unidade: ', numero[3])
-print('Dezena: ', numero[2])
-print('Centena: ', numero[1])
-print('Milhar: ', numero[0])
-
+numero = int(input('Digite um número: '))
+u = numero // 1 % 10
+d = numero // 10 % 10
+c = numero // 100 % 10
+m = numero // 1000 % 10
+print('Unidade: ', u)
+print('Dezena: ', d)
+print('Centena: ', c)
+print('Milhar: ', m)
