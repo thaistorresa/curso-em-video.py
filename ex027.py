@@ -2,8 +2,7 @@
 # Ex.: Ana Maria de Souza
 # primeiro: Ana
 # último: Souza
-nome = input('Digite seu nome completo: ')
+nome = str(input('Digite seu nome completo: ')).strip()
 quant = nome.split()
-q = int(len(quant))
 print('Primeiro:', quant[0])
-print('Último:', quant[q])
+print('Último:', quant[-1])
