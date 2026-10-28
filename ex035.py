@@ -2,7 +2,7 @@
 a = float(input('Digite o tamanho da primeira reta: '))
 b = float(input('Digite o tamanho da segunda reta: '))
 c = float(input('Digite o tamanho da terceira reta: '))
-if b - c < a < b + c or a - c < b < a + c or a - b < c < a + b:
+if b - c < a < b + c and a - c < b < a + c and a - b < c < a + b:
     print('As três retas podem formar um triângulo!')
 else:
     print('As três retas não podem formar um triângulo!')
