@@ -3,8 +3,8 @@
 # termos dessa progressão.
 p = int(input('Digite o primeiro termo: '))
 r = int(input('Digite a razão da PA: '))
+decimo = (p + (10 - 1) * r) + 1
 print('Os primeiros 10 termos dessa PA são')
-for c in range(p, 1000, r):
-    for c in range(0, 11):
-        print(c)
-???????????
+for c in range(p, decimo, r):
+        print('->', c, end=' ')
+print('FIM!')

@@ -4,5 +4,4 @@
 n = int(input('Escolha um número: '))
 print('A tabuada do {} é: '.format(n))
 for c in range(0, 11):
-    print(c, 'x {} = {}'.format(n, n*c))
-????
+    print('{:2} x {} = {}'.format(c, n, n*c))

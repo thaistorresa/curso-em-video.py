@@ -1,9 +1,16 @@
 # Faça um programa que leia um número inteiro e diga
 # se ele é ou não um número primo.
 n = int(input('Digite um número: '))
-for c in range(2,):
-    if n % c != 0:
-        print('É um número primo')
+tot = 0
+for c in range(1, n + 1):
+    if n % c == 0:
+        print('\033[33m', end='')
+        tot += 1
     else:
-        print('Não é um número primo')
-???????
+        print('\033[31m', end='')
+    print(c, end=' ')
+print('\n\033[mO número {} foi divisível {} vezes.'.format(n, tot))
+if tot == 2:
+    print('Logo, {} é um número primo'.format(n))
+else:
+    print('Logo, {} não é um número primo'.format(n))
