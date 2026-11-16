@@ -6,17 +6,21 @@
 from random import randint
 from time import sleep
 print('-=' * 50)
-print('Vou pensar em um número de 0 a 5, tente adivinhar em qual pensei...')
+print('Vou pensar em um número de 0 a 10, tente adivinhar em qual pensei...')
 print('-=' * 50)
-pc = randint(0, 5)
+pc = randint(0, 10)
 usu = int(input('Adivinhe o número: '))
 plp = 0
 print('Será que você acertou? tan tan tan ...')
-sleep(3)
+sleep(2)
 while usu != pc:
-    usu = int(input('Sabia que você não lia mentes HAHAHA \nTente de novo: '))
-    plp += 1
+    if usu > pc:
+        usu = int(input('\033[31mSabia que você não lia mentes HAHAHA \n\033[33mTente um número menor: \033[m'))
+        plp += 1
+    if usu < pc:
+        usu = int(input('\033[31mSabia que você não lia mentes HAHAHA \n\033[33mTente um número maior: \033[m'))
+        plp += 1
 if pc == usu:
-    print('Você é mesmo o bichão! Pensei em {} e você adivinhou!'.format(usu))
+    print('\033[32mVocê é mesmo o bichão! Pensei em {} e você adivinhou!\033[32m'.format(usu))
     plp += 1
-print('Você tentou me vencer {} vezes.'.format(plp))
+print('Você fez {} palpites.'.format(plp))

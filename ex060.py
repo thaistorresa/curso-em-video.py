@@ -10,3 +10,17 @@ while u < n:
     u += 1
 print('{} = '.format(n), end='')
 print(factorial(n))
+
+
+'''outra maneira de fazer:
+n = int(input('Digite um número: '))
+c = 0
+produto = 1
+print('Calculando {}! = '.format(n))
+while c > 0:
+    print('{}'.format(c))
+    print(' x ' if c > 1 else ' = ', end='')
+    produto *= c
+    c -= 1
+print('{}'.format(produto))
+'''
