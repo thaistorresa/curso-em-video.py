@@ -9,3 +9,17 @@ while c < 11:
     print(' -> ', end='')
     print(termo, end='')
     c += 1
+print('Fim!')
+
+'''
+outra forma de resolver:
+pri = int(input('Digite o priemiro termo: '))
+r = int(input('Digite a razão: '))
+termo = pri
+c = 1
+while c <=10:
+    print('{} -> '.format(termo), end='')
+    termo += razão
+    c += 1
+print('Fim!')
+'''
