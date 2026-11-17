@@ -3,11 +3,10 @@
 # valor 999, que é a condição de parada. No final,
 # mostre quantos números foram digitados e qual foi a
 # soma entre eles (desconsiderando o flag).
-soma = 0
-quant = 0
-n = int(input('Digite um números inteiro: '))
+soma = quant = 0
+n = int(input('Digite um números inteiro [999 para parar]: '))
 while n != 999:
-    n = int(input('Digite mais um números inteiro: '))
+    n = int(input('Digite um números inteiro [999 para parar]: '))
     quant += 1
     soma += n
-print('Foram digitados {} números e a soma deles é {}.'.format(quant, soma - 999))
+print('Foram digitados {} números e a soma deles é {}.'.format(quant, soma))
