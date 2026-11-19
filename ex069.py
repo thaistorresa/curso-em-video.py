@@ -11,14 +11,18 @@ while True:
     print('CADASTRE UMA PESSOA')
     print('-' * 50)
     idade = int(input('Idade: '))
-    sexo = str(input('Sexo: [M/F] ')).upper().strip()[0]
+    sexo = ' '
+    while sexo not in 'MmFf':
+        sexo = str(input('Sexo: [M/F] ')).upper().strip()[0]
     print('-' * 50)
-    continuar = str(input('Quer continuar? [S/N] ')).upper().strip()[0]
+    continuar = ' '
+    while continuar not in 'SN':
+        continuar = str(input('Quer continuar? [S/N] ')).upper().strip()[0]
     if sexo == 'F':
         if idade < 20:
             mulher += 1
             menosvinte += 1
-    if idade > 18:
+    if idade >= 18:
         maisdezoito += 1
     if sexo == 'M':
         homem += 1

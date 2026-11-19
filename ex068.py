@@ -9,10 +9,12 @@ print('-=' * 30)
 resultado = ''
 cont = 0
 while True:
-    pc = randint(1,10)
+    pc = randint(0,10)
     usu = int(input('Diga um valor: '))
-    escolha = str(input('Par ou ímpar? [P/I] ')).upper().strip()[0]
     soma = pc + usu
+    escolha = ' '
+    while escolha not in 'PpIi':
+        escolha = str(input('Par ou ímpar? [P/I] ')).upper().strip()[0]
     print('-' * 30)
     if soma % 2 == 0:
         resultado = 'P'

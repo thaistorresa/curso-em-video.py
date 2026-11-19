@@ -5,9 +5,9 @@
 while True:
     n = int(input('Quer ver a tabuada de qual valor? '))
     print('-' * 50)
-    if n == -n:
+    if n < 0:
         break
     for c in range(1, 11):
-            print(f'{n:2} x {c:2} = {n * c:2}')
+        print(f'{n:2} x {c:2} = {n * c:2}')
     print('-' * 50)
 print('PROGRAMA TABUADA ENCERRADO. Volte sempre!')
