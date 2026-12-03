@@ -6,8 +6,6 @@
 lista = []
 while True:
     num = int(input('Digite um valor: '))
-    '''while num not in int:
-        num = int(input('Digite um valor: '))'''
     if num not in lista:
         lista.append(num)
         print('Valor adicionado com sucesso...')
