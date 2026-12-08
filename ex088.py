@@ -10,8 +10,13 @@ print('-' * 50)
 qt = int(input('Quantos jogos você quer que eu sorteie? '))
 print(f'{'-=' * 10:^10} SORTEANDO {qt} JOGOS {'-=' * 10:^10}')
 for jogo in range(1, qt + 1):
-    lista = [[randint(1, 60 )], [randint(1, 60 )],
-             [randint(1, 60)], [randint(1, 60 )],
-             [randint(1, 60)], [randint(1, 60 )]]
+    lista = []
+    while True:
+        num = randint(1, 60)
+        if num not in lista:
+            lista.append(num)
+        if len(lista) == 6:
+            break
+    lista.sort()
     print(f'Jogo {jogo}: {lista}')
 print(f'{'-=' * 10:^10} < BOA SORTE! > {'-=' * 10:^10}')

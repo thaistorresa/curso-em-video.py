@@ -14,6 +14,7 @@ while True:
     aluno.append(nota1)
     aluno.append(nota2)
     aluno.append(media)
+    #aluno.append([nome, [nota1, nota2], media])
     lista.append(aluno[:])
     aluno.clear()
     perg = str(input('Quer continuar? [S/N] ')).upper().strip()[0]
@@ -31,8 +32,9 @@ while True:
     qual = int(input('Mostrar notas de qual aluno? (999 interrompe) '))
     if qual == 999:
         break
-    print(f'Notas de {lista[qual][0]} são {lista[qual][1]:.1f} e {lista[qual][2]:.1f}')
-    print('-' * 40)
+    if qual <= len(lista) - 1:
+        print(f'Notas de {lista[qual][0]} são {lista[qual][1]:.1f} e {lista[qual][2]:.1f}')
+        print('-' * 40)
 print('FINALIZANDO...')
 print('<<< VOLTE SEMPRE >>>')
 
