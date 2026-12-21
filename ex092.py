@@ -16,6 +16,5 @@ if dic['CTPS'] != 0:
     dic['salário'] = float(input('Salário: R$ '))
     dic['Aposentadoria'] = dic['Idade'] + (35 - (date.today().year - dic['Contratação']))
 print('-=' * 40)
-print(dic)
 for c, v in dic.items():
-    print(f'{c} tem o valor {v}')
+    print(f'    - {c} tem o valor {v}')
