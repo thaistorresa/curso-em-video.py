@@ -6,7 +6,6 @@
 from random import randint
 from time import sleep
 lista = []
-
 def sorteia():
     for c in range(0, 5):
         lista.append(randint(0, 10))
