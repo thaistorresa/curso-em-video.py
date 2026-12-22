@@ -20,7 +20,12 @@ while True:
     jog.append(dic.copy())
     gols.clear()
     tot = 0
-    cont = str(input('Quer continuar? [S/N] ')).upper().strip()[0]
+    while True:
+        cont = str(input('Quer continuar? [S/N] ')).upper().strip()[0]
+        if cont in 'SN':
+            break
+        else:
+            print('Erro! Responda apenas S ou N.')
     if cont in 'N':
         break
 print('-=' * 40)
