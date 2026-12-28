@@ -6,12 +6,12 @@
 def leiaInt(digite):
     print('-' * 30)
     while True:
-        num = input(digite)
+        num = str(input(digite))
         if num.isnumeric() == True:
             num = int(num)
             return num
         else:
-            print(f'\33[31mERRO! Digite um número inteiro válido.\33[m')
+            print(f'\033[31mERRO! Digite um número inteiro válido.\33[m')
 
 # Programa Principal
 n = leiaInt('Digite um número: ')

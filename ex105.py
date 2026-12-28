@@ -18,11 +18,11 @@ def notas(* av, sit=False):
     dic['total'] = len(av)
     dic['maior'] = max(av)
     dic['menor'] = min(av)
-    dic['média'] = (sum(av))/len(av)
+    dic['média'] = sum(av)/len(av)
     if sit == True:
         if dic['média'] >= 7:
             dic['situação'] = 'BOA'
-        elif 6.9 > dic['média'] > 5.5:
+        elif 6.9 > dic['média'] >= 5:
             dic['situação'] = 'RAZOÁVEL'
         else:
             dic['situação'] = 'RUIM'

@@ -14,6 +14,7 @@ def voto(nasc):
         return f'Com {idade} anos: NÃO VOTA.'
 
 
+# Programa Principal
 print('-' * 30)
 ano = int(input('Em que ano você nasceu? '))
 print(voto(ano))

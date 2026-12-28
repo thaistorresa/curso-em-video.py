@@ -4,16 +4,18 @@
 # ser capaz de mostrar a ficha do jogador, mesmo que
 # algum dado não tenha sido informado corretamente.
 def ficha(nome='<desconhecido>', gols=0):
-    if nome == '':
+    if nome.strip() == '':
         nome = '<desconhecido>'
-    if gols != '' and not gols.isnumeric():
-        gols = input('ERRO! Digite apenas números. \nNúmero de Gols: ')
+        # ou ficha(nome='<desconhecido>')
     if gols == '':
         gols = 0
     return f'O jogador {nome} fez {gols} gol(s) no campeonato.'
 
 
+# Programa Principal
 print('-' * 50)
-nome = input('Nome do Jogador: ')
-gols = input('Número de Gols: ')
+nome = str(input('Nome do Jogador: '))
+gols = str(input('Número de Gols: '))
+if gols != '' and not gols.isnumeric():
+    gols = input('ERRO! Digite apenas números. \nNúmero de Gols: ')
 print(ficha(nome, gols))
