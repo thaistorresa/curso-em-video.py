@@ -1,33 +1,33 @@
-def metade(n, form=False):
+def metade(n=0, form=False):
     if form == False:
         return n/2
     elif form == True:
         return moeda(n/2)
 
-def dobro(n, form=False):
+def dobro(n=0, form=False):
     if form == False:
         return n * 2
     elif form == True:
         return moeda(n * 2)
 
-def aumentar(n, p, form=False):
+def aumentar(n=0, p=0, form=False):
     if form == False:
         return n + ((p/100) * n)
     elif form == True:
         return moeda(n + ((p/100) * n))
 
-def diminuir(n, p, form=False):
+def diminuir(n=0, p=0, form=False):
     if form == False:
         return n - ((p/100) * n)
     elif form == True:
         return moeda(n - ((p/100) * n))
 
-def moeda(x):
+def moeda(x=0):
     x = f'R${x:.2f}'
     y = x.replace('.', ',')
     return y
 
-def resumo(n, x, y):
+def resumo(n=0, x=10, y=5):
     print('-' * 30)
     print(f'{'RESUMO DO VALOR':^30}')
     print('-' * 30)

@@ -1,6 +1,6 @@
 def leiaDinheiro(msg):
     while True:
-        var = input(msg)
+        var = input(msg) # ou var = input(msg).replace(',', '.')
         x = var.replace(',', '.')
         y = x.replace('.', '')
         if y.isnumeric() and x.count('.') <= 1:

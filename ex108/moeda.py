@@ -1,16 +1,16 @@
-def metade(n):
+def metade(n = 0):
     return n/2
 
-def dobro(n):
+def dobro(n = 0):
     return n * 2
 
-def aumentar(n, p):
+def aumentar(n = 0, p = 0):
     return n + ((p/100) * n)
 
-def diminuir(n, p):
+def diminuir(n = 0, p = 0):
     return n - ((p/100) * n)
 
-def moeda(x):
-    x = f'R${x:.2f}'
+def moeda(x = 0, moeda = 'R$'):
+    x = f'{moeda}{x:.2f}'
     y = x.replace('.', ',')
     return y

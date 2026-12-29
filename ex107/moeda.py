@@ -1,11 +1,18 @@
 def metade(n):
-    return n/2
+    res = n/2
+    return res
+
 
 def dobro(n):
-    return n * 2
+    res = n * 2
+    return res
+
 
 def aumentar(n, p):
-    return n + ((p/100) * n)
+    res = n + ((p / 100) * n)
+    return res
+
 
 def diminuir(n, p):
-    return n - ((p/100) * n)
+    res = n - ((p / 100) * n)
+    return res
