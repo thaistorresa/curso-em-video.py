@@ -6,27 +6,28 @@ def leiaInt(digite):
     print('-' * 30)
     while True:
         try:
-            num = str(input(digite))
-            num = int(num)
-            return num
+            num = int(input(digite))
         except KeyboardInterrupt:
             print('\033[31mUsuário preferiu não digitar esse número.\033[m')
             return 0
-        except ValueError:
+        except (ValueError, TypeError):
             (print(f'\033[31mERRO! Digite um número inteiro válido.\33[m'))
+            continue
+        else:
+            return num
 
 
 def leiaFloat(digite):
     while True:
         try:
-            num = str(input(digite)).replace(',', '.')
-            num = float(num)
-            return num
+            num = float(input(digite))
         except KeyboardInterrupt:
             print('\033[31mUsuário preferiu não digitar esse número.\033[m')
             return 0.0
-        except ValueError:
+        except (ValueError, TypeError):
             print(f'\033[31mERRO! Digite um número real válido.\33[m')
+        else:
+            return num
 
 # Programa Principal
 n = leiaInt('Digite um número Inteiro: ')
